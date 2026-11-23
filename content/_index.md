@@ -4,7 +4,7 @@ You have arrived at the website for Princeton University's Department of Compute
 
 # Announcements
 
-- The lab will be **closed** for fall break starting **Friday, Oct 16, 2026** and will reopen on **Monday, Oct 26, 2026**.
+- The lab will remain **open** through **Monday, November 23, 2026**, and will be **closed** starting **Tuesday, November 24**, for Thanksgiving break. The lab will reopen on **Monday, November 30, 2026**.
 - The lab will be **open** for the semester starting on **Friday, Sep 4, 2026 at 7 pm**.
 - For this semester, both the COS 126 and the COS 226/217 labs will take place in the **Computer Science Building, Room 105**.
 
